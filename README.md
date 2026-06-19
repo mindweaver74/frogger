@@ -2,7 +2,7 @@
 
 > 차와 강을 조심하며 건너세요! 아이템으로 더 쉽게 건널 수 있어요 🌟
 
-**▶ 지금 바로 플레이** → [https://mindweaver74.github.io/frogger-reborn](https://mindweaver74.github.io/frogger-reborn)
+**▶ 지금 바로 플레이** → [https://mindweaver74.github.io/frogger-reborn](https://mindweaver74.github.io/frogger)
 
 ---
 
